@@ -13,7 +13,7 @@ const userTable = AppDataSource.getRepository(user);
 route.post("/", async (request, response) => {
     const {email, password} = request.body;
     
-    const userLogin = await userTable.findOneby({email, password, deletedAt: IsNull ()});
+    const userLogin = await userTable.findOneBy({email, password, deletedAt: IsNull ()});
 
     if(userLogin) {
         const token = generateToken({
@@ -22,7 +22,7 @@ route.post("/", async (request, response) => {
             typeUser: userLogin.typeUser
         });
 
-        return response.status(200).send({message: "Login efetuado com sucesso"});
+        return response.status(200).send({message: "Login efetuado com sucesso", token});
 
     } else {
         return response.status(401).send({message: "Login inválido"});
@@ -32,7 +32,7 @@ route.post("/", async (request, response) => {
 route.put("/reset", async (request, response) => {
     const {email} = request.body;
 
-    const user = await userTable.findOneby({email, deletedAt: IsNull ()});
+    const user = await userTable.findOneBy({email, deletedAt: IsNull ()});
 
     if(!user) {
         return response.status(400).send({message: "Email inválido"});

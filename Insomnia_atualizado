@@ -1,22 +1,29 @@
 type: collection.insomnia.rest/5.0
-schema_version: "5.1"
 name: My first collection
 meta:
-  id: wrk_7058dacfd54e47c0bcc8743404e0f418
-  created: 1789607494046
-  modified: 1793227191350
-  description: ""
+  id: wrk_b991c81d690c46438943e31d1cc38219
+  created: 1796249787542
+  modified: 1796249787542
 collection:
-  - url: http://localhost:3333/user
-    name: New Request
+  - url: http://localhost:3333/login/reset
+    name: resetsenha
     meta:
-      id: req_f15d71ea83ad44b7a67ee82390780c5d
+      id: req_af1a6c73865748a7b46c8b75222cd972
       created: 1793227224407
-      modified: 1793227396734
+      modified: 1796250752132
       isPrivate: false
-      description: ""
       sortKey: -1793227224407
     method: PUT
+    body:
+      mimeType: application/json
+      text: |-
+        {
+        	"email": "dudatopolski@gmail.com"
+
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
     settings:
       renderRequestBody: true
       encodeUrl: true
@@ -25,24 +32,21 @@ collection:
         send: true
         store: true
       rebuildPath: true
-  - url: http://localhost:3333/user
-    name: New Request
+  - url: http://localhost:3333/login
+    name: login
     meta:
-      id: req_ec778b9dbc4b41bbadfe4b2a793e4f47
+      id: req_d1539999518740bdb356342fb793d5d4
       created: 1793227234299
-      modified: 1793227865276
+      modified: 1796250747085
       isPrivate: false
-      description: ""
       sortKey: -1793227234299
     method: POST
     body:
       mimeType: application/json
       text: |
         {
-        	"name":"Maria Eduarda",
         	"email":"dudatopolski@gmail.com",
-        	"password":"dudaumdoistres",
-        	"typeUser":"admin"
+        	"password":"6@4#zdgb*ug"
         }
     headers:
       - name: Content-Type
@@ -56,18 +60,16 @@ collection:
         store: true
       rebuildPath: true
   - url: http://localhost:3333/user
-    name: New Request
+    name: usuario
     meta:
-      id: req_440dedf2664e494b92fdf8264685b487
+      id: req_f8195fd220a844eba02ab19b4b058f8d
       created: 1793227243583
-      modified: 1793227723746
+      modified: 1796250759715
       isPrivate: false
-      description: ""
       sortKey: -1793227243583
     method: GET
     body:
       mimeType: application/json
-      text: ""
     headers:
       - name: Content-Type
         value: application/json
@@ -80,13 +82,12 @@ collection:
         store: true
       rebuildPath: true
   - url: http://localhost:3333/user
-    name: New Request
+    name: deleteusuario
     meta:
-      id: req_bc049559ef8042cc957e48eadab5b1af
+      id: req_3aa2285d743743d092698d2d3449ad87
       created: 1793227714236
-      modified: 1793227827126
+      modified: 1796250766666
       isPrivate: false
-      description: ""
       sortKey: -1793227714236
     method: DELETE
     settings:
@@ -100,11 +101,10 @@ collection:
   - url: http://localhost:3333/ator/
     name: ator
     meta:
-      id: req_8d89e7dc0be846bca39c7bf0dbe265ce
+      id: req_45086479e74948b3b5fd83553c62673a
       created: 1793227847985
-      modified: 1793231845781
+      modified: 1796250793658
       isPrivate: false
-      description: ""
       sortKey: -1793227847985
     method: GET
     body:
@@ -118,8 +118,13 @@ collection:
         	"foto_autor":"aranha.png"
         }
     headers:
-      - name: Content-Type
-        value: application/json
+      - id: pair_ce79dd0d74524fbbb94791bb90d7e1d5
+        disabled: false
+      - id: pair_1cab57b986844255ad13e36c6d687df3
+        name: Authorization
+        value: Bearer
+          eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjoiTWFyaWEgRWR1YXJkYSIsImVtYWlsIjoiZHVkYXRvcG9sc2tpQGdtYWlsLmNvbSIsInR5cGVVc2VyIjoiYWRtaW4iLCJpYXQiOjE3OTYyNTA1OTEsImV4cCI6MTc5NjI2ODU5MX0.OVT88er-2GLgjzkQ1xztbiULFgcusFPyAj5jZ5lCmeg
+        disabled: false
     settings:
       renderRequestBody: true
       encodeUrl: true
@@ -131,11 +136,10 @@ collection:
   - url: http://localhost:3333/genero/
     name: genero
     meta:
-      id: req_7527b539ecea4fa99098a1b497f983e1
+      id: req_3d59e41013f4445a8601bd46c4592a19
       created: 1793227957106
       modified: 1793231827743
       isPrivate: false
-      description: ""
       sortKey: -1793227957106
     method: GET
     body:
@@ -158,11 +162,10 @@ collection:
   - url: http://localhost:3333/diretor/
     name: diretor
     meta:
-      id: req_3a6f3ebd01884016b22b3c9c21a94b31
+      id: req_b534f0e28d224610abe76bc8b34cb8ad
       created: 1793227996319
-      modified: 1793232031390
+      modified: 1796249807550
       isPrivate: false
-      description: ""
       sortKey: -1793227996319
     method: GET
     body:
@@ -189,11 +192,10 @@ collection:
   - url: http://localhost:3333/premiacao/
     name: premiacao
     meta:
-      id: req_26ad68633d5e4486b55ca7829c9ed979
+      id: req_bcb2e6ffadfd48bf9d8ea7878256d241
       created: 1793228057651
-      modified: 1793232386560
+      modified: 1796250740074
       isPrivate: false
-      description: ""
       sortKey: -1793228057651
     method: GET
     body:
@@ -217,13 +219,13 @@ collection:
 cookieJar:
   name: Default Jar
   meta:
-    id: jar_559bd399a84c9c788e8a55bd68b16839adc10d6f
+    id: jar_0b8788d8ad5341b69f9b86cd656cc38a
     created: 1793227204389
     modified: 1793227204389
 environments:
   name: Base Environment
   meta:
-    id: env_559bd399a84c9c788e8a55bd68b16839adc10d6f
+    id: env_39d8146f536443bb87dd47285d47597e
     created: 1789607494047
     modified: 1793227191350
     isPrivate: false
